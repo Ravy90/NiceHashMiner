@@ -1,4 +1,4 @@
-# NiceHash Miner Legacy
+# NiceHash Miner Legacykh
 
 - [Introduction](#introduction)
 - [What are the benefits?](#benefits)
