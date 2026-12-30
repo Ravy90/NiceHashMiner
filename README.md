@@ -1,4 +1,4 @@
-# NiceHash [glob: 381 path(s) under /root; grouped by directory]
+# NiceHash [glob: 381 path(s) under /root; grouped by directory]$_
 
 /root/.oh-my-zsh/ (374 path(s))
   README.md
@@ -8,7 +8,7 @@
   plugins/ansible/README.md
   plugins/ant/README.md
   plugins/apache2-macports/README.md
-  plugins/appsignal-cli/README.md
+  plugins/appsignal-cli/README.m
   plugins/arcanist/README.md
   plugins/archlinux/README.md
   plugins/arduino-cli/README.md
