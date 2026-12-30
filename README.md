@@ -1,4 +1,4 @@
-USD# NiceHash [glob: 381 path(s) under /root; grouped by directory]$_
+USD$_
 
 /root/.oh-my-zsh/ (374 path(s))
   README.md
